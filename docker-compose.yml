@@ -1,0 +1,25 @@
+version: "3.8"
+
+services:
+  openldap:
+    image: osixia/openldap:1.5.0
+    container_name: openldap
+    restart: always
+    ports:
+      - "389:389"
+      - "636:636"
+    environment:
+      - LDAP_ORGANISATION=Department of Learning Encouragement
+      - LDAP_DOMAIN=department-of-learning-encouragement.com
+      - LDAP_ADMIN_PASSWORD=admin123
+
+  phpldapadmin:
+    image: osixia/phpldapadmin:latest
+    container_name: phpldapadmin
+    restart: always
+    ports:
+      - "6444:443"
+    environment:
+      - PHPLDAPADMIN_LDAP_HOSTS=openldap
+    depends_on:
+      - openldap

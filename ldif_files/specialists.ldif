@@ -1,0 +1,79 @@
+dn: cn=Specialist 1,ou=Specialist,ou=Executives,dc=department-of-learning-encouragement,dc=com
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+cn: Specialist 1
+sn: Specialist
+uid: specialist.1
+
+
+dn: cn=Specialist 2,ou=Specialist,ou=Executives,dc=department-of-learning-encouragement,dc=com
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+cn: Specialist 2
+sn: Specialist
+uid: specialist.2
+
+
+dn: cn=Specialist 3,ou=Specialist,ou=Executives,dc=department-of-learning-encouragement,dc=com
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+cn: Specialist 3
+sn: Specialist
+uid: specialist.3
+
+
+dn: cn=Specialist 4,ou=Specialist,ou=Executives,dc=department-of-learning-encouragement,dc=com
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+cn: Specialist 4
+sn: Specialist
+uid: specialist.4
+
+
+dn: cn=Specialist 5,ou=Specialist,ou=Executives,dc=department-of-learning-encouragement,dc=com
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+cn: Specialist 5
+sn: Specialist
+uid: specialist.5
+
+
+dn: cn=Specialist 6,ou=Specialist,ou=Executives,dc=department-of-learning-encouragement,dc=com
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+cn: Specialist 6
+sn: Specialist
+uid: specialist.6
+
+
+dn: cn=Specialist 7,ou=Specialist,ou=Executives,dc=department-of-learning-encouragement,dc=com
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+cn: Specialist 7
+sn: Specialist
+uid: specialist.7
+
+
+dn: cn=Specialist 8,ou=Specialist,ou=Executives,dc=department-of-learning-encouragement,dc=com
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+cn: Specialist 8
+sn: Specialist
+uid: specialist.8
+
+
+dn: cn=Specialist 9,ou=Specialist,ou=Executives,dc=department-of-learning-encouragement,dc=com
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+cn: Specialist 9
+sn: Specialist
+uid: specialist.9

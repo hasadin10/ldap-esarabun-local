@@ -1,0 +1,25 @@
+version: "3.8"
+
+services:
+  openldap-mycompany:
+    image: osixia/openldap:1.5.0
+    container_name: openldap-mycompany
+    restart: always
+    ports:
+      - "3892:389"
+      - "6362:636"
+    environment:
+      - LDAP_ORGANISATION=My Company
+      - LDAP_DOMAIN=mycompany.com
+      - LDAP_ADMIN_PASSWORD=admin123
+
+  phpldapadmin-mycompany:
+    image: osixia/phpldapadmin:latest
+    container_name: phpldapadmin-mycompany
+    restart: always
+    ports:
+      - "6445:443"
+    environment:
+      - PHPLDAPADMIN_LDAP_HOSTS=openldap-mycompany
+    depends_on:
+      - openldap-mycompany

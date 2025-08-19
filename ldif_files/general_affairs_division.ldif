@@ -1,0 +1,3 @@
+dn: ou=General Affairs Division,ou=Central Agency,dc=department-of-learning-encouragement,dc=com
+objectClass: organizationalUnit
+ou: General Affairs Division

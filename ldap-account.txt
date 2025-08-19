@@ -1,0 +1,15 @@
+docker-compose-dole.yml
+
+เข้าหน้า https://localhost:6445
+
+Login DN: cn=admin,dc=mycompany,dc=com
+
+Password: admin123
+--------------------------------------
+docker-compose-mycompany-yml
+
+เข้าหน้า https://localhost:6444
+
+Login DN: cn=admin,dc=department-of-learning-encouragement,dc=com
+
+Password: admin123

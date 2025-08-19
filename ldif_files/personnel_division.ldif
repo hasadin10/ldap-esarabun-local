@@ -1,0 +1,3 @@
+dn: ou=Personnel Division,ou=Central Agency,dc=department-of-learning-encouragement,dc=com
+objectClass: organizationalUnit
+ou: Personnel Division

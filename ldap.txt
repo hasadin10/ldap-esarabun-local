@@ -1,0 +1,16 @@
+dn: ou=subgroup,dc=department_of_learning_encouragement,dc=dole
+objectClass: organizationalUnit
+ou: subgroup
+
+dn: name=xxx,ou=subgroup,dc=department_of_learning_encouragement,dc=dole
+objectClass: organizationalUnit
+name=xxx
+
+------------------------------------------
+dn: ou=subgroup,dc=department_of_learning_encouragement,dc=dole
+objectClass: organizationalUnit
+ou: subgroup
+
+dn: name=xxxx,ou=subgroup,dc=department_of_learning_encouragement,dc=dole
+objectClass: organizationalUnit
+name=xxxx
